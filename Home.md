@@ -1,1 +1,1 @@
-Welcome to the kegerface wiki!
+Welcome to the Raspberry Pints wiki!
