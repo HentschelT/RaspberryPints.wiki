@@ -1,5 +1,5 @@
 Here's what I did when I cleaned up my db and installed a new rpints version:
-
+```
 To load a new update:
 1. Clean up database:
 a. Go to raspberry Pi terminal and type: mysql --user=your_username --password=your_password
@@ -20,3 +20,4 @@ b. Populate fields as you did in the original install
 5. Verify your RaspberryPints install:
 a. Open the taplist http://YOUR_IP_HERE/index.php
 b. Open admin http://YOUR_IP_HERE/admin/index.php
+```
