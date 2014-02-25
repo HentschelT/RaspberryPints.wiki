@@ -1,4 +1,4 @@
-From mcangeli:
+From mcangeli: https://github.com/RaspberryPints/RaspberryPints/issues/202
 
 I thought I would post this here in case anyone else experiences this as it DROVE ME CRAZY trying to resolve.
 
